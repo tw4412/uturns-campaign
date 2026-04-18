@@ -1,0 +1,281 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="ko"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;하늘에 속한 그리스도인 - 1주 실천 챌린지&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- 폰트 및 아이콘 설정 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Tailwind CSS (스타일링 프레임워크) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tailwind.config = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>theme: {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>extend: {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fontFamily: { sans: ['"Noto Sans KR"', 'sans-serif'] },</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>colors: {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>brand: {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>dark: '#0f172a', // Slate 900</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>gold: '#eab308', // Yellow 500</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>light: '#f8fafc', // Slate 50</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* 커스텀 스크롤바 및 애니메이션 */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { -webkit-tap-highlight-color: transparent; background-color: #f1f5f9; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fade-in { animation: fadeIn 0.5s ease-in-out; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-hover { transition: transform 0.2s, box-shadow 0.2s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="text-slate-800 antialiased pb-20"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- 상단 네비게이션 헤더 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="bg-brand-dark text-white sticky top-0 z-50 shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-2xl mx-auto px-5 py-4 flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 class="text-xl font-bold tracking-tight"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-cloud-sun text-brand-gold mr-2"&gt;&lt;/i&gt;U-TURNS</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-sm font-bold bg-brand-gold text-brand-dark px-3 py-1 rounded-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>1주 실천 캠페인</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="max-w-2xl mx-auto px-5 mt-6"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 타이틀 섹션 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="text-center mb-8 fade-in"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="text-3xl font-black text-brand-dark mb-2 leading-tight"&gt;하늘에 속한 그리스도인&lt;br&gt;실천 포트폴리오&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-slate-500 text-sm mb-4"&gt;에베소서 5:1-11 말씀을 기억하며 하루를 기록해봐요!&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 진행률 표시 바 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 flex items-center justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs font-bold text-slate-400 mb-1"&gt;나의 챌린지 진행도&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-lg font-bold text-brand-dark"&gt;&lt;span id="daysCount" class="text-brand-gold text-2xl"&gt;0&lt;/span&gt; / 7일 달성!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-1/2 h-4 bg-slate-100 rounded-full overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="progressBar" class="h-full bg-brand-gold transition-all duration-500" style="width: 0%;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 입력 폼 섹션 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="bg-white rounded-3xl shadow-lg p-6 mb-10 fade-in border border-slate-100 relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-brand-dark to-brand-gold"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-xl font-bold text-brand-dark mb-5 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fa-solid fa-pen-to-square text-brand-gold mr-2"&gt;&lt;/i&gt; 오늘 나의 실천 기록하기</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h3&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="campaignForm" class="space-y-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 1. 말 실천 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-bold text-slate-700 mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-comment-dots text-blue-500 mr-1"&gt;&lt;/i&gt; 나의 입술 (말)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="actionSpeech" required placeholder="예) 친구에게 짜증내지 않고 고맙다고 말했다"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                           </span>class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-gold focus:border-transparent transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 2. 시간 실천 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-bold text-slate-700 mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-hourglass-half text-green-500 mr-1"&gt;&lt;/i&gt; 나의 시간 활용</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="actionTime" required placeholder="예) 유튜브를 30분 줄이고 큐티를 했다"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                           </span>class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-gold focus:border-transparent transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 3. 사랑 실천 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-bold text-slate-700 mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fa-solid fa-heart text-red-500 mr-1"&gt;&lt;/i&gt; 나의 사랑 실천</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="actionLove" required placeholder="예) 부모님 어깨를 10분 동안 주물러 드렸다"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                           </span>class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-gold focus:border-transparent transition-all"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button type="submit" class="w-full bg-brand-dark text-white font-bold text-lg py-4 rounded-xl hover:bg-slate-800 transition-colors shadow-md mt-2 flex justify-center items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-check-circle mr-2"&gt;&lt;/i&gt; 포트폴리오에 등록하기</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 기록 리스트 (포트폴리오) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex justify-between items-end mb-4 px-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-xl font-bold text-brand-dark"&gt;나의 포트폴리오&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-xs text-slate-400"&gt;* 최신순으로 정렬됩니다&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 리스트 컨테이너 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="portfolioList" class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- 자바스크립트를 통해 기록이 여기에 추가됩니다. --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 빈 상태 표시 (기록이 없을 때) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="emptyState" class="text-center py-10 hidden fade-in"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-20 h-20 bg-slate-200 rounded-full flex items-center justify-center mx-auto mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fa-solid fa-folder-open text-3xl text-slate-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-slate-500 font-medium"&gt;아직 기록된 실천이 없어요.&lt;br&gt;첫 번째 실천을 기록해 보세요!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- 성공 알림창 (Toast) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="toast" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 bg-brand-gold text-brand-dark font-bold px-6 py-3 rounded-full shadow-lg transition-all duration-300 opacity-0 pointer-events-none translate-y-10 z-50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;i class="fa-solid fa-star mr-2"&gt;&lt;/i&gt; 참 잘했어요! 기록이 저장되었습니다.</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Javascript 로직 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 로컬 스토리지에서 기존 데이터 불러오기</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let portfolioData = JSON.parse(localStorage.getItem('uturns_campaign_data')) || [];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const form = document.getElementById('campaignForm');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const listContainer = document.getElementById('portfolioList');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const emptyState = document.getElementById('emptyState');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const toast = document.getElementById('toast');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const daysCountEl = document.getElementById('daysCount');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const progressBar = document.getElementById('progressBar');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 초기 렌더링</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderPortfolio();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 폼 제출 이벤트</p>
+<p class="p1"><span class="Apple-converted-space">        </span>form.addEventListener('submit', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 최대 7일까지만 기록하도록 제한 (선택사항)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (portfolioData.length &gt;= 7) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert("훌륭합니다! 이미 7일의 실천을 모두 완료하셨습니다.");</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const speech = document.getElementById('actionSpeech').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const time = document.getElementById('actionTime').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const love = document.getElementById('actionLove').value;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 날짜 포맷팅 (예: 10월 25일 수요일)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const today = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateOptions = { month: 'long', day: 'numeric', weekday: 'short' };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateString = today.toLocaleDateString('ko-KR', dateOptions);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const newEntry = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: Date.now(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>date: dateString,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>speech: speech,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>time: time,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>love: love</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 데이터 배열 앞에 추가 (최신순)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>portfolioData.unshift(newEntry);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 로컬 스토리지에 저장</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('uturns_campaign_data', JSON.stringify(portfolioData));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 폼 초기화</p>
+<p class="p1"><span class="Apple-converted-space">            </span>form.reset();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 화면 업데이트</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderPortfolio();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showToast();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 포트폴리오 리스트 렌더링 함수</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderPortfolio() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>listContainer.innerHTML = ''; // 초기화</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 진행률 업데이트</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const count = portfolioData.length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>daysCountEl.innerText = count;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>progressBar.style.width = `${(count / 7) * 100}%`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (count === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>emptyState.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>emptyState.classList.add('hidden');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>portfolioData.forEach((entry, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const dayNumber = portfolioData.length - index; // 역순 번호 매기기</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const card = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>card.className = 'bg-white rounded-2xl shadow-sm border border-slate-100 p-5 card-hover fade-in relative';</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>card.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="deleteEntry(${entry.id})" class="absolute top-4 right-4 text-slate-300 hover:text-red-500 transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;i class="fa-solid fa-trash-can"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="bg-brand-dark text-white text-xs font-bold px-2 py-1 rounded mr-2"&gt;DAY ${dayNumber}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="text-slate-500 text-sm font-bold"&gt;${entry.date}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-blue-100 text-blue-500 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 shrink-0"&gt;&lt;i class="fa-solid fa-comment-dots text-xs"&gt;&lt;/i&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-slate-700"&gt;&lt;span class="font-bold mr-1"&gt;말:&lt;/span&gt;${entry.speech}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-green-100 text-green-500 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 shrink-0"&gt;&lt;i class="fa-solid fa-hourglass-half text-xs"&gt;&lt;/i&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-slate-700"&gt;&lt;span class="font-bold mr-1"&gt;시간:&lt;/span&gt;${entry.time}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="bg-red-100 text-red-500 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 shrink-0"&gt;&lt;i class="fa-solid fa-heart text-xs"&gt;&lt;/i&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-slate-700"&gt;&lt;span class="font-bold mr-1"&gt;사랑:&lt;/span&gt;${entry.love}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>listContainer.appendChild(card);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 특정 기록 삭제 함수</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function deleteEntry(id) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(confirm("이 기록을 삭제하시겠습니까?")) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>portfolioData = portfolioData.filter(entry =&gt; entry.id !== id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>localStorage.setItem('uturns_campaign_data', JSON.stringify(portfolioData));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderPortfolio();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 알림창 띄우기</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showToast() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>toast.classList.remove('opacity-0', 'translate-y-10');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>toast.classList.add('opacity-100', 'translate-y-0');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>toast.classList.remove('opacity-100', 'translate-y-0');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>toast.classList.add('opacity-0', 'translate-y-10');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, 3000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
